@@ -1,0 +1,11 @@
+{
+  "name": "sales-pipeline",
+  "version": "1.0.0",
+  "packages": [
+    "@amodalai/connection-salesforce",
+    "@amodalai/connection-slack"
+  ],
+  "memory": {
+    "enabled": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "conversation": [
+    {
+      "role": "agent",
+      "text": "📈 Pipeline Update — Tue Apr 29\n\n**Moved to Negotiation (3 deals, $84k)**\n• Acme Corp — $32k ARR, enterprise plan\n• Brightside Labs — $28k ARR, annual commitment\n• Nova Digital — $24k ARR, 3-seat team plan\n\n**Closed Won 🎉**\n• TechFlow Inc — $32k ARR (was in negotiation 12 days)\n\n**Stale Deals (>14 days, no activity)**\n⚠ Initech Solutions — $18k, last contact 18 days ago\n⚠ Globex Industries — contract sent, no response (12 days)\n\n**Follow-up Needed:**\n• Initech — send check-in email, offer demo extension\n• Globex — call the champion directly, contract may be stuck in legal\n\n**Pipeline Total:** $412k across 23 active deals\n**This Week's Forecast:** $64k (2 deals expected to close)"
+    },
+    {
+      "role": "user",
+      "text": "Draft a follow-up for Initech"
+    },
+    {
+      "role": "agent",
+      "text": "Here's a draft for Initech:\n\n---\n\nSubject: Quick check-in — your Amodal trial\n\nHi Marcus,\n\nI wanted to check in — it's been a couple weeks since our last conversation about the team plan. I know evaluating new tools takes time, especially with everything on your plate.\n\nA few things since we last spoke:\n• We shipped the Salesforce integration you asked about\n• I extended your trial through end of month so there's no rush\n\nWould a 15-minute call this week help move things forward? I can walk through any remaining questions your team has.\n\nBest,\n[Your name]\n\n---\n\nWant me to send this, or adjust the tone?"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "morning-update",
+  "schedule": "0 8 * * 1-5",
+  "prompt": "Generate today's pipeline update and post it to the sales Slack channel."
+}
