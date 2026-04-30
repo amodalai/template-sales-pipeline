@@ -1,6 +1,20 @@
 {
   "title": "Daily Sales Pipeline Update",
   "tagline": "Morning pipeline snapshot in Slack. Flags stale deals and follow-ups needed.",
+  "platforms": ["Salesforce", "Slack"],
+  "snippet": "📈 $412k across 23 active deals\n🎉 TechFlow closed — $32k ARR\n⚠ 2 stale deals need follow-up\n📬 Draft follow-up ready for Initech",
+  "thumbnailConversation": [
+    {"role": "agent", "content": "📈 Pipeline Update — Tue Apr 29\n\nMoved to Negotiation: 3 deals, $84k\nClosed Won 🎉 TechFlow Inc — $32k ARR\n⚠ 2 stale deals need follow-up"},
+    {"role": "user", "content": "Draft a follow-up for Initech"},
+    {"role": "agent", "content": "Here's a draft check-in email for Marcus at Initech. I extended their trial and mentioned the new Salesforce integration."}
+  ],
+  "connections": ["Salesforce", "Slack"],
+  "skillSummaries": [
+    "Morning pipeline snapshot posted to Slack",
+    "Flags stale deals with no activity >14 days",
+    "Drafts personalized follow-up emails",
+    "Weekly forecast with close predictions"
+  ],
   "author": "@amodal",
   "verified": true
 }
